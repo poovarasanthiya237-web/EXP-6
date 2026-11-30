@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name: Poovarasan| | **Reg. No.: 26017024 | |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
@@ -46,26 +46,24 @@ In practice, a small residual voltage is observed at the null position due to ca
 4. Always start each set of readings from the null position.
 
 ## CIRCUIT DIAGRAM
+  <img width="1204" height="1600" alt="image" src="https://github.com/user-attachments/assets/8b813121-8c11-481f-9773-47de7955452c" />
 
-*[ Insert the LVDT construction / circuit diagram here ]*
-
-**Figure 1:** LVDT – construction and circuit diagram
 
 ## SIMULATION USING VIRTUAL LAB
 
-Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
+
+<img width="1060" height="616" alt="image" src="https://github.com/user-attachments/assets/0390d8a8-c9b4-4989-9a8c-6fb4fc684b81" />
+
+
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
-
-**Figure 2:** Virtual Lab – positive displacement of core
+<img width="1510" height="787" alt="Screenshot 2026-11-29 145204" src="https://github.com/user-attachments/assets/92a5d17e-d461-4ce3-a8fd-3295f4a4d5ab" />
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="1487" height="817" alt="Screenshot 2026-11-29 145234" src="https://github.com/user-attachments/assets/538a76f6-a446-47fc-ac0b-169642560230" />
 
-**Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
 
@@ -75,31 +73,23 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |1 |0.15 |
+| 2 | 2| 0.30|
+| 3 |3 | 0.45|
+| 4 |4 | 0.60|
+| 5 | 5| 0.75|
+| 6 | 6| 0.90|
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |-1 | -0.15|
+| 2 | -2| -0.30|
+| 3 | -3| -0.45|
+| 4 | -4| -0.60|
+| 5 | -5| -0.75|
+| 6 | -6| -0.90|
 
 ## FORMULA
 

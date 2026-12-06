@@ -82,23 +82,23 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 |1 | 15|
-| 2 |2 | 30|
-| 3 | 3| 45|
-| 4 | 4| 60 |
-| 5 |5 | 75|
-| 6 |6 | 90|
+| 1 |1 | 0.15|
+| 2 |2 | 0.30|
+| 3 | 3| 0.45|
+| 4 | 4| 0.60 |
+| 5 |5 | 0.75|
+| 6 |6 | 0.90|
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 |-1 | -15|
-| 2 |-2 | -30|
-| 3 |-3 | -45|
-| 4 |-4 | -60|
-| 5 |-5 | -75|
-| 6 | -6| -90|
+| 1 |-1 | -0.15|
+| 2 |-2 | -0.30|
+| 3 |-3 | -0.45|
+| 4 |-4 | -0.60|
+| 5 |-5 | -0.75|
+| 6 | -6| -0.90|
 
 
 ## FORMULA
